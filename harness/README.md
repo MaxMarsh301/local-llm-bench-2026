@@ -1,6 +1,6 @@
 # harness/ — скрипты и материалы прогонов
 
-Аутентичные артефакты стенда, которыми выполнялись 20 замеров. Пути внутри — пути исходной машины; что заменять — в [../reproduce.md](../reproduce.md#замена-путей). Секреты (ключи, env прокси) в каталог намеренно не входят.
+Аутентичные артефакты стенда, которыми выполнялись замеры. Пути внутри — пути исходного стенда. Секреты (ключи) в каталог намеренно не входят.
 
 ## Файлы
 
@@ -22,10 +22,10 @@
 | `engines/ninfer-qwen4-serve.sh` | обёртка NInfer-all: `--vision --default-reasoning-effort max --api-key` |
 | `engines/llama-b13604-muse-serve.sh` | обёртка llama.cpp b13604 (CUDA 12.8): `--reasoning-effort xhigh` |
 | `engines/basalt/*.json` | конфиги движка Basalt: Qwen4 NVFP4, Mistral 5 Nano, Inkling 2 Mini |
-| `chrome/google-chrome` | обёртка Google Chrome → Chrome for Testing с локальным прокси (для headless-проверок агента) |
+| `chrome/google-chrome` | обёртка Google Chrome → Chrome for Testing (для headless-проверок агента) |
 
 ## Зависимости раннера
 
 - `zstd` (разбор session-логов), Python 3 с `PyYAML` (только `new_instance.py` с DeepSeek);
 - systemd user-сессия с шиной D-Bus (юниты стартуют через `busctl`);
-- приватные файлы: ключ DeepSeek (для прогона 20), env-файл прокси, ключ ingress — их нет в репозитории.
+- приватные файлы: ключ ingress, ключ DeepSeek — их в репозитории нет.
