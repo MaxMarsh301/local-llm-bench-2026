@@ -1,0 +1,13 @@
+[Unit]
+Description=Clean test DSH for store benchmark
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/anton/projects/anton/anton-llm
+ExecStart=/home/anton/projects/anton/anton-llm/runtimes/dsh-bench-test.sh %i
+Restart=no
+TimeoutStopSec=20s
+
+[Install]
+WantedBy=default.target

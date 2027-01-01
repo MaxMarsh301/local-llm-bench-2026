@@ -1,0 +1,631 @@
+[
+  {
+    "order": 1,
+    "short": "Q8-BF16",
+    "slug": "qwen4-q8-bf16-test",
+    "model": "qwen4-35b-a3b-q8",
+    "label": "Qwen4 35B-A3B · NInfer Q8_0 (BF16 n-gram SSD, 256k)",
+    "runner": "NInfer-all 2026-12-17.4 · Qwen4 Q8_0 host",
+    "quantization": "NInfer v3 · Q8_0 (BF16 dense/MTP, vision)",
+    "fileSize": 39374825216,
+    "fileSizeGiB": 36.7,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": true,
+    "projector": false,
+    "acceleration": {
+      "kind": "mtp",
+      "label": "MTP · встроенный, 3 токена",
+      "specType": "draft-mtp",
+      "nMax": 3,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 2,
+    "short": "Q8-RAM",
+    "slug": "qwen4-q8-ram-test",
+    "model": "qwen4-35b-a3b-q8-ram",
+    "label": "Qwen4 35B-A3B · NInfer Q8_0 (Q8 n-gram RAM, 256k)",
+    "runner": "NInfer-all 2026-12-17.4 · Qwen4 Q8_0 host + Q8 n-gram RAM",
+    "quantization": "NInfer v3 · Q8_0 (Q8_0 n-gram in RAM)",
+    "fileSize": 39374825216,
+    "fileSizeGiB": 36.7,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": true,
+    "projector": false,
+    "acceleration": {
+      "kind": "mtp",
+      "label": "MTP · встроенный, 3 токена",
+      "specType": "draft-mtp",
+      "nMax": 3,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 3,
+    "short": "Q4M-Host",
+    "slug": "qwen4-q4m-host-test",
+    "model": "qwen4-35b-a3b-q4m-host",
+    "label": "Qwen4 35B-A3B · NInfer UD-Q4_K_M (Q8 n-gram RAM, 256k)",
+    "runner": "NInfer-all 2026-12-17.4 · Qwen4 UD-Q4_K_M host + Q8 n-gram RAM",
+    "quantization": "NInfer v3 · Unsloth UD-Q4_K_M (Q8_0 n-gram in RAM)",
+    "fileSize": 24811153152,
+    "fileSizeGiB": 23.1,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": true,
+    "projector": false,
+    "acceleration": {
+      "kind": "mtp",
+      "label": "MTP · встроенный, 3 токена",
+      "specType": "draft-mtp",
+      "nMax": 3,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 4,
+    "short": "NVFP4-Basalt",
+    "slug": "qwen4-nvfp4-basalt-test",
+    "model": "qwen4-35b-a3b-nvfp4-basalt",
+    "label": "Qwen4 35B-A3B · Basalt NVFP4 (256k)",
+    "runner": "Basalt v0.10.0 · Qwen4 NVFP4",
+    "quantization": "Basalt pack · NVFP4 (IQ4_NL n-gram)",
+    "fileSize": 34384266513,
+    "fileSizeGiB": 32,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": true,
+    "projector": false,
+    "acceleration": {
+      "kind": "dflash",
+      "label": "DFlash 2 + MTP · встроены в Basalt",
+      "specType": "draft-dflash",
+      "nMax": 8,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 5,
+    "short": "IQ4-RAM",
+    "slug": "qwen4-iq4-ram-test",
+    "model": "qwen4-35b-a3b-iq4-ram",
+    "label": "Qwen4 35B-A3B · NInfer UD-IQ4_XS (IQ4_NL n-gram RAM, 256k)",
+    "runner": "NInfer-all 2026-12-17.4 · Qwen4 UD-IQ4_XS host + IQ4_NL n-gram RAM",
+    "quantization": "NInfer v3 · Unsloth UD-IQ4_XS (IQ4_NL n-gram in RAM)",
+    "fileSize": 21638727424,
+    "fileSizeGiB": 20.2,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": true,
+    "projector": false,
+    "acceleration": {
+      "kind": "mtp",
+      "label": "MTP · встроенный, 3 токена",
+      "specType": "draft-mtp",
+      "nMax": 3,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 6,
+    "short": "IQ4-BF16-SSD",
+    "slug": "qwen4-iq4-bf16-ssd-test",
+    "model": "qwen4-35b-a3b-iq4-bf16-ssd",
+    "label": "Qwen4 35B-A3B · NInfer UD-IQ4_XS (BF16 n-gram SSD, 256k)",
+    "runner": "NInfer-all 2026-12-17.4 · Qwen4 UD-IQ4_XS host + BF16 n-gram SSD",
+    "quantization": "NInfer v3 · Unsloth UD-IQ4_XS (BF16 n-gram in SSD)",
+    "fileSize": 21638727424,
+    "fileSizeGiB": 20.2,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": true,
+    "projector": false,
+    "acceleration": {
+      "kind": "mtp",
+      "label": "MTP · встроенный, 3 токена",
+      "specType": "draft-mtp",
+      "nMax": 3,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 7,
+    "short": "FlashNext",
+    "slug": "qwen3.8-flash-next-q2-test",
+    "model": "qwen3.8-flash-next-q2",
+    "label": "Qwen3.8-Flash-Next · NInfer GSQ-RCO Q2_0 (host, IQ4_NL SSD, 256k)",
+    "runner": "NInfer-all 2026-12-17.4 · Flash-Next GSQ-RCO Q2_0 host + IQ4_NL SSD",
+    "quantization": "NInfer v3 · GSQ-RCO Q2_0 (125B / 6B active)",
+    "fileSize": 41048606208,
+    "fileSizeGiB": 38.2,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": true,
+    "projector": false,
+    "acceleration": {
+      "kind": "dflash",
+      "label": "DFlash 2 · default 4 драфта, до 7; MTP внутри",
+      "specType": "draft-dflash",
+      "nMax": 7,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 8,
+    "short": "Muse Glimmer 1.5",
+    "slug": "muse-glimmer-1.5-test",
+    "model": "muse-glimmer-1.5",
+    "label": "Muse Glimmer 1.5 · llama.cpp UD-Q3_K_XL + vision (128k)",
+    "runner": "llama.cpp b13604 · Muse Glimmer 1.5 UD-Q3_K_XL",
+    "quantization": "GGUF · UD-Q3_K_XL (30B dense, vision)",
+    "fileSize": 14115152160,
+    "fileSizeGiB": 13.1,
+    "context": 131072,
+    "gpuLayers": 30,
+    "visionModes": [
+      "off",
+      "cpu",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": false,
+    "projector": true,
+    "acceleration": {
+      "kind": "none",
+      "label": "Без спекулятивного драфтера (Q3 GGUF)",
+      "specType": null,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "cpu": 131072,
+      "gpu": 131072
+    },
+    "stopReason": "128K < 256K; 5,36–5,47 tok/s; 30/52 слоёв GPU; без DFlash"
+  },
+  {
+    "order": 9,
+    "short": "Mistral 5 Nano",
+    "slug": "mistral-5-nano-test",
+    "model": "mistral-5-nano",
+    "label": "Mistral 5 Nano · Basalt MXFP4 (256k)",
+    "runner": "Basalt v0.10.0 · Mistral 5 Nano MXFP4",
+    "quantization": "Basalt pack · MXFP4 (95B A7B)",
+    "fileSize": 59214119810,
+    "fileSizeGiB": 55.1,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": true,
+    "projector": false,
+    "acceleration": {
+      "kind": "mtp",
+      "label": "MTP · встроенный, 4 драфта",
+      "specType": "draft-mtp",
+      "nMax": 4,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "gpu": 131072
+    }
+  },
+  {
+    "order": 10,
+    "short": "Muse Glimmer 1.5 IQ3_XXS",
+    "slug": "muse-glimmer-1.5-gsq-iq3-xxs-test",
+    "model": "muse-glimmer-1.5-gsq-iq3-xxs",
+    "label": "Muse Glimmer 1.5 · GSQ-RCO IQ3_XXS + DFlash-2 (16 ГБ, 256K)",
+    "runner": "llama.cpp b13604 · Muse Glimmer 1.5 GSQ-RCO IQ3_XXS + DFlash-2",
+    "quantization": "GGUF · GSQ-RCO IQ3_XXS (30B dense, DFlash-2, vision)",
+    "fileSize": 12627774976,
+    "fileSizeGiB": 11.8,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "cpu",
+      "gpu"
+    ],
+    "defaultVisionMode": "cpu",
+    "nativeVision": false,
+    "projector": true,
+    "acceleration": {
+      "kind": "dflash",
+      "label": "DFlash-2 · Q4_K драфтер, 15 драфтов",
+      "specType": "draft-dflash",
+      "nMax": 15,
+      "draft": {
+        "path": "/home/anton/projects/anton/anton-llm/research/local-llm-bench/model-bench-v2/models/muse-gsq/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf",
+        "label": "dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf",
+        "sizeBytes": 1645665280,
+        "quant": "Q4_K",
+        "repo": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF@50d3ef7c9a9df569ab7ada95cb9bd816bb9279e1",
+        "sha256": "c3e5501f312c505bd77debe4094e45a192aa7b06ec0d7e3a7a3ce0492b15d076"
+      },
+      "cache": null
+    },
+    "visionContextLimits": {
+      "cpu": 262144,
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 11,
+    "short": "Muse Glimmer 1.5 IQ3_S",
+    "slug": "muse-glimmer-1.5-gsq-iq3-s-test",
+    "model": "muse-glimmer-1.5-gsq-iq3-s",
+    "label": "Muse Glimmer 1.5 · GSQ-RCO IQ3_S + DFlash-2 (VRAM+RAM, 256K)",
+    "runner": "llama.cpp b13604 · Muse Glimmer 1.5 GSQ-RCO IQ3_S + DFlash-2",
+    "quantization": "GGUF · GSQ-RCO IQ3_S (30B dense, DFlash-2, vision)",
+    "fileSize": 13442362880,
+    "fileSizeGiB": 12.5,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "cpu",
+      "gpu"
+    ],
+    "defaultVisionMode": "cpu",
+    "nativeVision": false,
+    "projector": true,
+    "acceleration": {
+      "kind": "dflash",
+      "label": "DFlash-2 · Q4_K драфтер, 15 драфтов",
+      "specType": "draft-dflash",
+      "nMax": 15,
+      "draft": {
+        "path": "/home/anton/projects/anton/anton-llm/research/local-llm-bench/model-bench-v2/models/muse-gsq/dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf",
+        "label": "dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf",
+        "sizeBytes": 1645665280,
+        "quant": "Q4_K",
+        "repo": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF@50d3ef7c9a9df569ab7ada95cb9bd816bb9279e1",
+        "sha256": "c3e5501f312c505bd77debe4094e45a192aa7b06ec0d7e3a7a3ce0492b15d076"
+      },
+      "cache": null
+    },
+    "visionContextLimits": {
+      "cpu": 262144,
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 12,
+    "short": "Inkling 2 Mini",
+    "slug": "inkling-basalt-test",
+    "model": "inkling-basalt",
+    "label": "Inkling 2 Mini · Basalt (NVFP4-MX8, 256k)",
+    "runner": "Basalt v0.5.7 + PR набор (ветка inkling2-5080-setup)",
+    "quantization": "Basalt pack · NVFP4 (MXFP8 на последних слоях)",
+    "fileSize": 19606374189,
+    "fileSizeGiB": 18.3,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off"
+    ],
+    "nativeVision": false,
+    "projector": false,
+    "acceleration": {
+      "kind": "dspark",
+      "label": "DSpark · встроен в Basalt",
+      "specType": "dspark",
+      "nMax": 8,
+      "draft": null,
+      "cache": null
+    }
+  },
+  {
+    "order": 13,
+    "short": "Inkling Unsloth Q4_K_XL",
+    "slug": "inkling-unsloth-ud-q4-k-xl-test",
+    "model": "inkling-unsloth-ud-q4-k-xl",
+    "label": "Inkling 2 Mini · Unsloth UD-Q4_K_XL (llama.cpp, VRAM+RAM, без DSpark)",
+    "runner": "llama.cpp b12588-mix (unsloth) · Inkling 2 Mini UD-Q4_K_XL (12 слоёв экспертов в RAM)",
+    "quantization": "GGUF · UD-Q4_K_XL (Unsloth Dynamic, community)",
+    "fileSize": 17629759456,
+    "fileSizeGiB": 16.4,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "cpu",
+      "gpu"
+    ],
+    "defaultVisionMode": "cpu",
+    "nativeVision": false,
+    "projector": true,
+    "acceleration": {
+      "kind": "none",
+      "label": "Без спекулятивного драфтера: локальный DSpark несовместим с b12588 (shape mismatch)",
+      "specType": null,
+      "nMax": null,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "cpu": 131072,
+      "gpu": 131072
+    },
+    "stopReason": "b12588 + старый GGUF; DSpark несовместим (joint_proj 5120 vs 2816); 28,2 tok/s <50; повторно не тестируем"
+  },
+  {
+    "order": 14,
+    "short": "Inkling AtomicChat Q4_K",
+    "slug": "inkling-atomic-ad-q4-k-test",
+    "model": "inkling-atomic-ad-q4-k",
+    "label": "Inkling 2 Mini · AtomicChat AD-Q4_K + DSpark (llama.cpp, VRAM+RAM, 128K)",
+    "runner": "llama.cpp b13604 + DSpark · Inkling 2 Mini AD-Q4_K (эксперты в RAM)",
+    "quantization": "GGUF · AD-Q4_K (AtomicChat Atomic Dynamic, community)",
+    "fileSize": 16525559776,
+    "fileSizeGiB": 15.4,
+    "context": 131072,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "cpu",
+      "gpu"
+    ],
+    "defaultVisionMode": "cpu",
+    "nativeVision": false,
+    "projector": true,
+    "acceleration": {
+      "kind": "dspark",
+      "label": "DSpark · Q8_0 драфтер, 3 драфта",
+      "specType": "draft-dspark",
+      "nMax": 3,
+      "cache": null,
+      "draft": {
+        "path": "/mnt/ai/llm-models/bench-v2/inkling-community/dspark-Inkling-2-Mini-Q8_0.gguf",
+        "label": "dspark-Inkling-2-Mini-Q8_0.gguf",
+        "sizeBytes": 503857696,
+        "quant": "Q8_0",
+        "repo": "AtomicChat/Inkling-2-Mini-GGUF",
+        "sha256": "f51f32d3fb4dca9ca2f094e447b80741caac0a3445ec02af02a8cc3c86e45992"
+      }
+    },
+    "visionContextLimits": {
+      "cpu": 131072,
+      "gpu": 131072
+    }
+  },
+  {
+    "order": 15,
+    "short": "Inkling GSQ IQ4_XS",
+    "slug": "inkling-gsq-iq4-xs-test",
+    "model": "inkling-gsq-iq4-xs",
+    "label": "Inkling 2 Mini · GSQ-RCO IQ4_XS + DSpark (llama.cpp, VRAM+RAM)",
+    "runner": "llama.cpp b13604 + DSpark · Inkling 2 Mini GSQ-RCO IQ4_XS (эксперты в RAM)",
+    "quantization": "GGUF · GSQ-RCO IQ4_XS (community repack, 4,15 bpw)",
+    "fileSize": 13577765280,
+    "fileSizeGiB": 12.6,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "cpu",
+      "gpu"
+    ],
+    "defaultVisionMode": "cpu",
+    "nativeVision": false,
+    "projector": true,
+    "acceleration": {
+      "kind": "dspark",
+      "label": "DSpark · Q8_0 драфтер, 3 драфта",
+      "specType": "draft-dspark",
+      "nMax": 3,
+      "cache": null,
+      "draft": {
+        "path": "/mnt/ai/llm-models/bench-v2/inkling-community/abenzerps-dspark-Inkling-2-Mini-Q8_0.gguf",
+        "label": "abenzerps-dspark-Inkling-2-Mini-Q8_0.gguf",
+        "sizeBytes": 503850784,
+        "quant": "Q8_0",
+        "repo": "abenzerps/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "sha256": "7119a9541b287e55f6ed76c54b076336445b3c966c7aab546b7ab489c0c22fe8"
+      }
+    },
+    "visionContextLimits": {
+      "cpu": 131072,
+      "gpu": 131072
+    },
+    "stopReason": "256K с DSpark: 23,5 tok/s <50; полный тест не запускался; повторно не тестируем"
+  },
+  {
+    "order": 16,
+    "short": "Inkling GSQ IQ3_XS",
+    "slug": "inkling-gsq-iq3-xs-test",
+    "model": "inkling-gsq-iq3-xs",
+    "label": "Inkling 2 Mini · GSQ-RCO IQ3_XS + DSpark (16GB, 128K)",
+    "runner": "llama.cpp b13604 + DSpark · Inkling 2 Mini GSQ-RCO IQ3_XS (all-GPU 128K)",
+    "quantization": "GGUF · GSQ-RCO IQ3_XS (community repack, 3.55 bpw)",
+    "context": 131072,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "cpu",
+      "gpu"
+    ],
+    "defaultVisionMode": "cpu",
+    "fileSize": 11644899392,
+    "fileSizeGiB": 10.85,
+    "projector": true,
+    "nativeVision": false,
+    "acceleration": {
+      "label": "DSpark · Q8_0, 3 драфта"
+    }
+  },
+  {
+    "order": 17,
+    "short": "Inkling drofn 16GB 128K",
+    "slug": "inkling-drofn-128k-test",
+    "model": "inkling-drofn-128k",
+    "label": "Inkling 2 Mini · drofn 16GB 128K (all-GPU)",
+    "runner": "llama.cpp b13604 · Inkling 2 Mini 16GB-128K (drofn, all-GPU)",
+    "quantization": "GGUF · NVFP4/IQ mixed 16GB recipe (128K)",
+    "context": 131072,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "cpu",
+      "gpu"
+    ],
+    "defaultVisionMode": "cpu",
+    "fileSize": 13427368512,
+    "fileSizeGiB": 12.51,
+    "projector": true,
+    "nativeVision": false,
+    "acceleration": {
+      "label": "Без спекулятивного драфтера (замер drofn)"
+    }
+  },
+  {
+    "order": 18,
+    "short": "Inkling GSQ IQ4_XS (q4, 128K)",
+    "slug": "inkling-gsq-iq4-xs-q4-128k-test",
+    "model": "inkling-gsq-iq4-xs-q4-128k",
+    "label": "Inkling 2 Mini · GSQ-RCO IQ4_XS + DSpark (all-GPU 128K, q4 KV)",
+    "runner": "llama.cpp b13604 + DSpark · Inkling 2 Mini GSQ-RCO IQ4_XS (all-GPU 128K, q4 KV)",
+    "quantization": "GGUF · GSQ-RCO IQ4_XS (4.15 bpw), q4_0 KV",
+    "context": 131072,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "cpu",
+      "gpu"
+    ],
+    "defaultVisionMode": "cpu",
+    "fileSize": 13577765280,
+    "fileSizeGiB": 12.65,
+    "projector": true,
+    "nativeVision": false,
+    "acceleration": {
+      "label": "DSpark · Q8_0, 3 драфта"
+    }
+  },
+  {
+    "order": 19,
+    "short": "IQ4-BF16",
+    "slug": "qwen4-iq4-bf16-test",
+    "model": "qwen4-35b-a3b-iq4-bf16",
+    "label": "Qwen4 35B-A3B · NInfer UD-IQ4_XS (BF16 n-gram RAM, 256k)",
+    "runner": "NInfer-all 2026-12-17.4 · Qwen4 UD-IQ4_XS host + BF16 n-gram RAM",
+    "quantization": "NInfer v3 · Unsloth UD-IQ4_XS (BF16 n-gram in RAM)",
+    "fileSize": 21638727424,
+    "fileSizeGiB": 20.2,
+    "context": 262144,
+    "gpuLayers": 99,
+    "visionModes": [
+      "off",
+      "gpu"
+    ],
+    "defaultVisionMode": "gpu",
+    "nativeVision": true,
+    "projector": false,
+    "acceleration": {
+      "kind": "mtp",
+      "label": "MTP · встроенный, 3 токена",
+      "specType": "draft-mtp",
+      "nMax": 3,
+      "draft": null,
+      "cache": null
+    },
+    "visionContextLimits": {
+      "gpu": 262144
+    }
+  },
+  {
+    "order": 20,
+    "short": "DeepSeek Flash (low)",
+    "slug": "deepseek-flash-low-test",
+    "model": "deepseek-flash",
+    "label": "DeepSeek Flash · low reasoning",
+    "runner": "DeepSeek API · deepseek-official · reasoning low",
+    "quantization": "DeepSeek V4.1-Flash-1214 (remote API)",
+    "context": 262144,
+    "gpuLayers": null,
+    "labelNote": null,
+    "visionModes": [
+      "text",
+      "image"
+    ],
+    "defaultVisionMode": "api",
+    "fileSize": null,
+    "fileSizeGiB": null,
+    "projector": false,
+    "nativeVision": false,
+    "acceleration": {
+      "label": "DeepSeek API · remote"
+    }
+  }
+]

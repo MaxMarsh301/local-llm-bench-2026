@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "/srv/llm/models/basalt/Mistral-5-Nano-Preview-MXFP4.basalt",
+      "alias": "mistral5",
+      "gpu": "0",
+      "kv": "int8",
+      "max-context": 262144,
+      "vision": "dynamic",
+      "reasoning-effort": "max"
+    }
+  ],
+  "engine": {
+    "spec": 4
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 18082
+  }
+}

@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Test-DSH Chrome wrapper: Chrome for Testing with an explicit local proxy.
+# The benchmark's managed policy overrides Google Chrome's --proxy-server flag,
+# so headless QA uses CfT; a local auth-forwarding proxy supplies credentials.
+set -euo pipefail
+
+if [ "${DSH_BENCH_PROXY:-0}" != "1" ]; then
+  exec /usr/bin/google-chrome "$@"
+fi
+
+root=/home/anton/projects/anton/anton-llm
+cft="$root/work/model-bench-v2/chrome-for-testing/chrome-linux64/chrome"
+proxy_port=41000
+ws="${DSH_BENCH_WORKSPACE:-$PWD}"
+home_dir="$ws/.chrome-home"
+mkdir -p "$home_dir/.config"
+export HOME="$home_dir"
+export XDG_CONFIG_HOME="$home_dir/.config"
+
+exec "$cft" "$@" \
+  --proxy-server="http://127.0.0.1:${proxy_port}" \
+  --proxy-bypass-list="localhost;127.0.0.1;[::1];192.168.0.0/16"

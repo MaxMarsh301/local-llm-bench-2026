@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "models": [
+    {
+      "model": "/srv/llm/models/basalt/Inkling-2-Mini-NVFP4-MX8.basalt",
+      "gpu": "0",
+      "kv": "fp8",
+      "max-context": 262144,
+      "fit-max-tokens": true
+    }
+  ],
+  "engine": {
+    "spec": 8,
+    "expert-profile": "/opt/basalt/data/profiles/inkling2-24x128.prof"
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 18091
+  }
+}

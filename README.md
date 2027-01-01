@@ -6,15 +6,23 @@
 
 ## Файлы
 
-- [full-results.md](full-results.md) — полная сводка по 20 запускам: все колонки, включая параметры запуска, токены, время, память и служебные счётчики.
-- [top-decoding.md](top-decoding.md) — ТОП-15 по скорости декодирования.
-- [top-time.md](top-time.md) — ТОП-15 по полному времени работы.
-- [top-tokens.md](top-tokens.md) — ТОП-15 по количеству токенов.
-- [top-tool-calls.md](top-tool-calls.md) — ТОП-15 по количеству вызовов инструментов.
-- [top-steps.md](top-steps.md) — ТОП-15 по количеству шагов.
-- [top-compaction.md](top-compaction.md) — суммаризация контекста.
-- [top-han.md](top-han.md) — иероглифы Han в рассуждениях и сообщениях.
-- [csv/](csv/) — те же таблицы в CSV (разделитель `;`, десятичная запятая, UTF-8 с BOM). Строка DeepSeek в CSV помечена `API` в колонке «Место», итоговые строки — прочерком.
+Результаты и рейтинги — в каталоге [results/](results/):
+
+- [results/full-results.md](results/full-results.md) — полная сводка по 20 запускам: все колонки, включая параметры запуска, токены, время, память и служебные счётчики.
+- [results/top-decoding.md](results/top-decoding.md) — ТОП-15 по скорости декодирования.
+- [results/top-time.md](results/top-time.md) — ТОП-15 по полному времени работы.
+- [results/top-tokens.md](results/top-tokens.md) — ТОП-15 по количеству токенов.
+- [results/top-tool-calls.md](results/top-tool-calls.md) — ТОП-15 по количеству вызовов инструментов.
+- [results/top-steps.md](results/top-steps.md) — ТОП-15 по количеству шагов.
+- [results/top-compaction.md](results/top-compaction.md) — суммаризация контекста.
+- [results/top-han.md](results/top-han.md) — иероглифы Han в рассуждениях и сообщениях.
+- [results/csv/](results/csv/) — те же таблицы в CSV (разделитель `;`, десятичная запятая, UTF-8 с BOM). Строка DeepSeek в CSV помечена `API` в колонке «Место», итоговые строки — прочерком.
+
+Параметры и повтор прогонов:
+
+- [parameters.md](parameters.md) — собранные параметры всех 20 запусков: стенд, версии ПО и движков, параметры DSH-сессий, формулы замеров, файлы весов и источники, командные флаги движков, остановленные прогоны.
+- [reproduce.md](reproduce.md) — пошаговые инструкции запуска: движки, ingress, чистый DSH-инстанс, прогон сессии, сбор метрик, правила серии и список путей для замены.
+- [harness/](harness/) — скрипты прогонов (подготовка инстанса, управление сессией, сбор метрик, телеметрия), overlay-шаблон DSH, промпт, референсы, конфиги движков.
 
 ## Как читать
 
@@ -34,3 +42,4 @@
 
 - У NInfer-строк (1, 2, 3, 5, 6, 7, 19) и Basalt-строк (4, 9, 12) колонки `Слоёв на видеокарте` и `Батч/микробатч` — значения профиля, а не фактические параметры движка. `MoE на CPU —` у этих строк означает «не задано/не измерялось», а не «экспертов на CPU нет».
 - 31 failed/cancelled-попытка: NVFP4-Basalt — 21, Mistral 5 Nano — 8, Inkling 2 Mini — 1, IQ4-BF16-SSD — 1 (cancelled, `client_disconnected`).
+- Формулы расчёта скоростей, телеметрия и методика замеров — в [parameters.md](parameters.md#measurement-параметры); как повторить каждый запуск — в [reproduce.md](reproduce.md).
